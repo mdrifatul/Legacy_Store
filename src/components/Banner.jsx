@@ -12,7 +12,7 @@ const Banner = () => {
           viewport={{ once: true }}
           className="flex items-center justify-center"
         >
-          <img className="md:w-[600px] w-[400px]" src="./banner.png" alt="" />
+          <img className="md:w-[500px] w-[400px]" src="./banner.png" alt="" />
         </motion.div>
         <motion.div
           initial={{ opacity: 0, x: 50 }}
