@@ -1,18 +1,58 @@
-# React + Vite
+# Legacy Store
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Legacy Store is a premium, modern e-commerce web application built for high-end furniture retail. It features a stunning, fully-responsive UI with smooth scroll animations, a cohesive design language, and an intuitive shopping cart experience.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Premium Aesthetic**: Clean layouts, editorial typography, and high-quality imagery.
+- **Fluid Animations**: Scroll-triggered staggered entrances and micro-interactions using Framer Motion.
+- **Shopping Cart**: Fully functional client-side shopping cart with adjustable quantities and local storage persistence.
+- **Responsive Design**: Perfect viewing experience across mobile, tablet, and desktop devices.
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+- **Framework**
+- **Build Tool**
+- **Routing**
+- **Animations**
+- **Icons**
 
-Note: This will impact Vite dev & build performances.
+## Project Setup Instructions
 
-## Expanding the ESLint configuration
+Follow these steps to run the project locally:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 1. Clone the repository
+
+```bash
+git clone git@github.com:mdrifatul/Legacy_Store.git
+cd Legacy_Store
+```
+
+### 2. Install dependencies
+
+Ensure you have Node.js installed, then run:
+
+```bash
+npm install
+```
+
+### 3. Start the development server
+
+```bash
+npm run dev
+```
+
+This will start the local server, typically available at `http://localhost:5173`.
+
+### 4. Build for production
+
+To create a production-ready bundle:
+
+```bash
+npm run build
+```
+
+## Additional Notes
+
+- **Local Storage**: The shopping cart state is persisted in your browser's `localStorage`, ensuring items remain in the cart even if you refresh the page.
+- **Checkout**: The "Checkout" process is currently a UI demonstration (frontend only) and does not connect to a real payment processing backend.
