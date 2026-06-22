@@ -13,7 +13,7 @@ const Cart = () => {
         <p className="text-gray-500 mb-8">Looks like you haven't added any items to your cart yet.</p>
         <Link 
           to="/" 
-          className="bg-neutral-900 text-white px-8 py-3 text-sm font-semibold tracking-wider hover:bg-neutral-800 transition-colors uppercase"
+          className="bg-amber-600 border-b-2 border-emerald-900 hover:bg-amber-800 text-white px-8 py-3 text-sm font-semibold tracking-wider transition-colors uppercase"
         >
           Continue Shopping
         </Link>
